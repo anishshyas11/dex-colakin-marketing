@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.glow {
+  background: radial-gradient(60% 50% at 50% 0%, rgba(37,99,235,.45), transparent 70%);
+}
+
+.bg-indigo-500, .bg-indigo-500:hover { background: #2563EB; }
+.text-indigo-300 { color: #6CB6FF; }
+
+/* DeX lettering: white, blue and yellow */
+header a[href="#top"] {
+  display: flex;
+  align-items: center;
+  font-size: 1.75rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ffffff 40%, #6CB6FF 65%, #FBBC14);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Big Colakin logo */
+header a[href="#top"] img {
+  height: 2.5rem;
+  width: auto;
+  max-width: none;
+  margin-right: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 0.4rem;
+  background: #E8EEF9;
+}
